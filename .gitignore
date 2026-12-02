@@ -1,0 +1,5 @@
+node_modules/
+dist/
+public/assets/room.spz
+public/audio/
+.DS_Store

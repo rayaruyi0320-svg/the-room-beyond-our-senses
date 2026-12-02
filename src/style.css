@@ -1,0 +1,25 @@
+* { box-sizing: border-box; }
+html, body, #app, #viewport { width: 100%; height: 100%; margin: 0; }
+body { font-family: system-ui, sans-serif; color: white; background: #171b20; }
+canvas { display: block; }
+.filter-defs { position: absolute; width: 0; height: 0; overflow: hidden; }
+#viewport canvas.dog-color { filter: url('#dog-color-filter'); }
+#viewport { position: relative; }
+.scent-canvas { position: absolute; inset: 0; pointer-events: none; }
+.overlay { position: fixed; top: 24px; left: 26px; max-width: 260px; text-shadow: 0 1px 4px #0009; pointer-events: none; }
+h1 { margin: 0 0 8px; font-size: 14px; font-weight: 500; }
+p { margin: 5px 0; font-size: 13px; line-height: 1.4; }
+.mode-switch { display: flex; gap: 18px; margin: 14px 0; pointer-events: auto; }
+.mode-switch button { background: none; border: none; border-radius: 0; padding: 4px 0; color: #fff9; font: inherit; font-size: 13px; cursor: pointer; }
+.mode-switch button[aria-pressed="true"] { color: white; border-bottom: 1px solid white; }
+.mode-switch button:focus-visible, .audio-toggle:focus-visible { outline: 2px solid white; outline-offset: 2px; }
+#scent-panel[hidden] { display: none; }
+.scent-legend { list-style: none; margin: 8px 0; padding: 0; font-size: 11px; }
+.scent-legend li { display: flex; align-items: center; gap: 10px; margin: 9px 0; }
+.scent-key { flex: none; box-shadow: none; }
+.scent-key.trail { width: 22px; height: 12px; background: #B88732 !important; clip-path: polygon(0 35%,20% 10%,35% 40%,55% 20%,70% 45%,100% 35%,88% 85%,60% 70%,35% 95%,10% 70%); }
+.scent-key.cloud { width: 18px; height: 14px; background: repeating-linear-gradient(155deg,transparent 0 3px,#526CB3 3px 5px,transparent 5px 7px) !important; border-radius: 30%; }
+.scent-key.cluster { width: 16px; height: 16px; background: radial-gradient(circle at 25% 35%,#E8DCA5 13%,#665d44 14% 19%,transparent 20%),radial-gradient(circle at 70% 65%,#E8DCA5 16%,#665d44 17% 22%,transparent 23%) !important; }
+.scent-key.plant { width: 15px; height: 8px; background: #78996B !important; border-radius: 90% 0 90% 0; transform: rotate(-25deg); }
+.hint { margin-top: 16px; font-size: 10px; color: #fffb; }
+.audio-toggle { position: fixed; left: 26px; bottom: 20px; z-index: 20; background: #151a20a8; color: white; border: 0; padding: 7px 12px; cursor: pointer; }

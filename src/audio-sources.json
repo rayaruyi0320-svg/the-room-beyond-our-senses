@@ -1,0 +1,182 @@
+[
+  {
+    "id": "clock",
+    "name": "Grandfather clock",
+    "url": "/audio/clock.wav",
+    "position": [
+      -0.9217960173951938,
+      1.6919231862695718,
+      -3.3521866751767897
+    ],
+    "volume": 0.2,
+    "refDistance": 1,
+    "rolloff": 4,
+    "loop": true,
+    "enabled": true,
+    "dogBoost": 12,
+    "dogFrequency": 2800,
+    "dogLevel": 2.4,
+    "dogDistanceFactor": 0.5,
+    "dogPitch": 0
+  },
+  {
+    "id": "keys",
+    "name": "Keys",
+    "url": "/audio/keys.wav",
+    "position": [
+      -2.5573120164014487,
+      1.220015699955165,
+      -3.063259314602781
+    ],
+    "volume": 0.35,
+    "refDistance": 1,
+    "rolloff": 4,
+    "loop": true,
+    "enabled": true,
+    "dogBoost": 12,
+    "dogFrequency": 3500,
+    "dogLevel": 2.4,
+    "dogDistanceFactor": 0.5,
+    "dogPitch": 200
+  },
+  {
+    "id": "knob",
+    "name": "Door handle",
+    "url": "/audio/knob.wav",
+    "position": [
+      0.6270703493596995,
+      1.1674441968948723,
+      -2.609903627663675
+    ],
+    "volume": 0.25,
+    "refDistance": 1,
+    "rolloff": 4,
+    "loop": true,
+    "enabled": true,
+    "dogBoost": 8,
+    "dogFrequency": 3000,
+    "dogLevel": 1.8,
+    "dogDistanceFactor": 0.65,
+    "dogPitch": 0
+  },
+  {
+    "id": "bowl",
+    "name": "Bowl set down",
+    "url": "/audio/bowl.wav",
+    "position": [
+      -1.8202967755311035,
+      0.9497852101152031,
+      0.8389314652601377
+    ],
+    "volume": 0.2,
+    "refDistance": 1,
+    "rolloff": 4,
+    "loop": true,
+    "enabled": true,
+    "dogBoost": 3,
+    "dogFrequency": 3000,
+    "dogLevel": 1.5,
+    "dogDistanceFactor": 0.75,
+    "dogPitch": 0
+  },
+  {
+    "id": "food",
+    "name": "Dry food poured",
+    "url": "/audio/food.wav",
+    "position": [
+      -0.46019707490788275,
+      0.24930585962160245,
+      -2.9771904168062724
+    ],
+    "volume": 0.35,
+    "refDistance": 1,
+    "rolloff": 4,
+    "loop": true,
+    "enabled": true,
+    "dogBoost": 12,
+    "dogFrequency": 2800,
+    "dogLevel": 2.4,
+    "dogDistanceFactor": 0.5,
+    "dogPitch": 150
+  },
+  {
+    "id": "blanket",
+    "name": "Blanket rustle",
+    "url": "/audio/blanket.mp3",
+    "position": [
+      1.114478142338291,
+      0.6920899898811521,
+      -1.545313268809043
+    ],
+    "volume": 0.25,
+    "refDistance": 1,
+    "rolloff": 4,
+    "loop": true,
+    "enabled": true,
+    "dogBoost": 4,
+    "dogFrequency": 3500,
+    "dogLevel": 1.6,
+    "dogDistanceFactor": 0.65,
+    "dogPitch": 100
+  },
+  {
+    "id": "room-tone",
+    "name": "Quiet room tone",
+    "url": "/audio/room-tone.wav",
+    "position": [
+      -0.4437666486531239,
+      1.458544474199658,
+      2.2647402806958663
+    ],
+    "volume": 0.35,
+    "refDistance": 1,
+    "rolloff": 0.2,
+    "loop": true,
+    "enabled": true,
+    "dogBoost": 0,
+    "dogFrequency": 6000,
+    "dogLevel": 0.65,
+    "dogDistanceFactor": 1,
+    "dogPitch": 0
+  },
+  {
+    "id": "kitchen",
+    "name": "Kitchen",
+    "url": "/audio/kitchen.wav",
+    "position": [
+      4.503548494180409,
+      0.5944499407890635,
+      3.014164507637604
+    ],
+    "volume": 0.4,
+    "refDistance": 1,
+    "rolloff": 4,
+    "loop": true,
+    "enabled": true,
+    "dogBoost": 2,
+    "dogFrequency": 3500,
+    "dogLevel": 1.1,
+    "dogDistanceFactor": 0.85,
+    "dogPitch": 0
+  },
+  {
+    "id": "birds",
+    "name": "Birdsong by the window",
+    "url": "/audio/birds.wav",
+    "position": [
+      -3.2,
+      1.9,
+      1.4
+    ],
+    "volume": 0.18,
+    "refDistance": 1.2,
+    "rolloff": 4,
+    "loop": true,
+    "enabled": true,
+    "dogBoost": 10,
+    "dogFrequency": 3000,
+    "dogLevel": 2.2,
+    "dogDistanceFactor": 0.55,
+    "dogPitch": 200
+  }
+]
