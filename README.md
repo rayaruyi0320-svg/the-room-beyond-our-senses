@@ -19,14 +19,13 @@ Dog Mode is an artistic translation for human audiences, **not a validated simul
 Node.js and npm are required:
 
 ```sh
-npm run fetch-assets
 npm ci
 npm run dev
 ```
 
 Open the local URL Vite prints. To build for static hosting, run `npm run build` and serve `dist/` over HTTP. Opening `index.html` via `file://` will not load the modules and media correctly. Configure Vite's base path if hosting under `/room/`.
 
-`npm run fetch-assets` downloads the room and nine recordings from the live project site into `public/`; the large media files are kept on the project site instead of the GitHub source tree. Requires an internet connection when first setting up the source. `src/settings.js` defines view heights, color parameters, and scent anchors; `src/scents.js` draws the scent glyphs; `src/audio-sources.json` records the spatial positions and Dog mix; `src/audio.js` implements playback. [One-page overview](docs/overview.docx) describes the research question and process.
+The SPZ room is included at `public/assets/room.spz` and the nine recordings at `public/audio/`. `src/settings.js` defines view heights, color parameters, and scent anchors; `src/scents.js` draws the scent glyphs; `src/audio-sources.json` records the spatial positions and Dog mix; `src/audio.js` implements playback. [One-page overview](docs/overview.docx) describes the research question and process.
 
 ## Process and credits
 
