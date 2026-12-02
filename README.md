@@ -2,7 +2,7 @@
 
 ![Dog Mode in the room](process/dog-mode.jpg)
 
-**[Raya's portfolio](https://rayaruyi.com)** · Interactive room link will be added when the portfolio update is published.
+**[Enter the interactive room](https://rayaruyi.com/room/index.html)** · [Raya's portfolio](https://rayaruyi.com)
 
 A browser-based sensory ecology experiment made for Duke Proseminar II (December 2026). Visitors explore the same Gaussian-splat room as a human or through a research-informed **Dog Mode**. The work asks which traces of passage, contact, food, plants, and sound become meaningful from a different sensory position.
 
