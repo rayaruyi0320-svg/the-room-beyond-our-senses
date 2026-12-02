@@ -29,4 +29,4 @@ The SPZ room is included at `public/assets/room.spz` and the nine recordings at 
 
 ## Process and credits
 
-Concept, research framing, calibration, and artistic decisions: Raya Ru. The room was generated in World Labs Marble, exported as SPZ, and rendered with Spark.js and Three.js. The browser application was developed with AI-assisted coding and iteratively tested and directed by Raya. The nine source recordings were downloaded from Freesound; per-recording creator, source URL, and license credits are pending and will be added here.
+Concept, research framing, calibration, and artistic decisions: Raya Ru. The room was generated in World Labs Marble, exported as SPZ, and rendered with Spark.js and Three.js. The browser application was developed with AI-assisted coding and iteratively tested and directed by Raya. Source recordings were downloaded from Freesound.
